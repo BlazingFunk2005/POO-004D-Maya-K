@@ -28,7 +28,7 @@ public class Main {
                 System.out.println("Creaccion de personaje");
 
                 System.out.print("\n Como llamaras a tu Agente? []: ");
-                personaje_1.nombre = sc.nextLine();
+                personaje_1.chequearNombre(sc.nextLine());
                 System.out.print("\n Cual es la faccion de tu Agente? []: ");
                 personaje_1.faccion = sc.nextLine();
                 System.out.print("\n Indique la HP de tu Agente []: ");
