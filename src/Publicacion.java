@@ -1,35 +1,33 @@
 public class Publicacion {
-    
     private String id;
     private String autor;
-    private String fechaDeCreacion;
-    private int likes;
-    boolean estaActiva;
+    private String fechaCreacion;
+    int likes;
+    protected boolean estaActiva;
 
-    public void publicacion(String id, String autor){
-
+    Publicacion(String id, String autor){
+        this.id = id;
+        this.autor = autor;
+        this.likes = 0;
     }
+
+    void setAutor(String nombreRecibido){
+        if(nombreRecibido.length() > 20) {
+            System.out.println("El nombre no puede exceder 20 characteres");
+        }
+        else{
+            this.autor = nombreRecibido;
+        }
+    }
+    String getAutor(){
+        return this.autor;
+    }
+
     public void darLike(){
-
-    }
-
-    public void mostrarDetalles(){
-
-    }
-
-    public boolean validarAutor(String autor){
-        return true;
-    }
-
-    public String getId(){
-        return null;
+        this.likes += 1;
     }
 
     public int getLikes(){
-        return 0;
-    }
-
-    public boolean isEstaActiva(){
-        return true;
+        return this.likes;
     }
 }
